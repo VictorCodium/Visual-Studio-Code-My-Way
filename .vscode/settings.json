@@ -1,0 +1,198 @@
+{
+
+    // Artificial Intelligence Settings
+    "chat.disableAIFeatures": true,
+    "chat.agent.enabled": false,
+    "chat.agent.networkFilter": true,
+    "chat.agent.maxRequests": 0,
+    "chat.mcp.access": "none",
+
+    // Breadcrumbs Settings
+    "breadcrumbs.enabled": false,
+
+    // Editor Appearance Settings
+    "editor.renderLineHighlight": "all",
+    "editor.stickyScroll.enabled": false,
+    "editor.guides.indentation": false,
+    "editor.minimap.enabled": false,
+    "editor.matchBrackets": "near",
+    "editor.glyphMargin": false,
+    "editor.lineNumbers": "off",
+
+    // Editor Appearance Settings (Folding)
+    "editor.foldingImportsByDefault": true,
+    "editor.foldingHighlight": false,
+
+    // Editor Appearance Settings (Padding)
+    "editor.padding.top": 18,
+    "editor.padding.bottom": 0,
+
+    // Editor Appearance Settings (Scroll)
+    "editor.scrollbar.horizontalScrollbarSize": 0,
+    "editor.scrollbar.verticalScrollbarSize": 0,
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+
+    // Editor Appearance Settings (Token)
+    "editor.tokenColorCustomizations": {
+        "[Min Dark]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "keyword.operator.accessor",
+                        "meta.group.braces.round.function.arguments",
+                        "meta.template.expression",
+                        "markup.fenced_code meta.embedded.block",
+                        "string"
+                    ],
+                    "settings": {
+                        "foreground": "#f8f8f8"
+                    }
+                }
+            ]
+        }
+    },
+
+    // Editor Behavior Settings
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "editor.linkedEditing": true,
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.addMissingImports.ts": "always",
+        "source.removeUnusedImports": "always",
+        "source.organizeImports": "always"
+    },
+
+    // Editor Font Settings
+    "editor.fontLigatures": "'calt', 'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'zero', 'onum'",
+    "editor.fontFamily": "Fira Code",
+    "editor.fontSize": 12,
+    "editor.lineHeight": 1.6,
+
+    // Explorer Appearance Settings
+    "explorer.decorations.badges": false,
+    "explorer.decorations.colors": false,
+    "explorer.compactFolders": false,
+
+    // Explorer Behavior Settings
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "explorer.sortOrder": "type",
+
+    // Explorer Behavior Settings (File Nesting)
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "package.json": "package-lock.json, tsconfig*, vite*, tailwind.config.ts, postcss.config.mjs, eslint.config.mjs, next.config.*",
+        "Dockerfile": "Dockerfile, docker-compose.yml, .dockerignore"
+    },
+
+    // Files Settings
+    "files.associations": {
+        "*.css": "tailwindcss"
+    },
+    "files.exclude": {
+        "**/node_modules": true,
+        "**/node_modules/**": true,
+        "**/*.log": true
+    },
+
+    // Formatting Settings
+    "html.format.enable": false,
+    "json.format.enable": false,
+    "less.format.enable": false,
+    "scss.format.enable": false,
+    "css.format.enable": false,
+
+    // Git Extension Settings
+    "git.openRepositoryInParentFolders": "never",
+    "git.autofetch": true,
+
+    // Integrated Browser Settings
+    "workbench.browser.dataStorage": "ephemeral",
+    "workbench.browser.maxHistoryEntries": 0,
+    "workbench.browser.searchEngine": "none",
+    "workbench.browser.enableChatTools": false,
+    "workbench.browser.newTabPlacement": "window",
+    "workbench.browser.sendElementsToChat.attachImages": false,
+    "workbench.browser.autoReloadOnFileChange": false,
+
+    // JavaScript/TypeScript Settings
+    "js/ts.inlayHints.enumMemberValues.enabled": true,
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "js/ts.preferences.quoteStyle": "single",
+    "js/ts.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis": true,
+    "js/ts.format.insertSpaceBeforeFunctionParenthesis": true,
+    "js/ts.format.insertSpaceAfterConstructor": true,
+    "js/ts.format.semicolons": "remove",
+    "js/ts.preferences.importModuleSpecifierEnding": "minimal",
+    "js/ts.preferences.importModuleSpecifier": "non-relative",
+
+    // Search Settings
+    "search.showLineNumbers": true,
+    "search.smartCase": true,
+
+    // Symbols Extension Settings
+    "symbols.hidesExplorerArrows": true,
+    "symbols.files.associations": {
+        "*.service.ts": "ts",
+        "*.service.js": "js"
+    },
+
+    // Telemetry Settings
+    "telemetry.feedback.enabled": false,
+    "telemetry.telemetryLevel": "off",
+
+    // Terminal Font Settings
+    "terminal.integrated.fontFamily": "Fira Code",
+    "terminal.integrated.fontSize": 12,
+    "terminal.integrated.lineHeight": 1.6,
+
+    // Window Appearance Settings
+    "window.menuBarVisibility": "compact",
+    "window.commandCenter": false,
+    "window.title": "Visual Studio Codium ${dirty}",
+
+    // Workbench Appearance Settings
+    "workbench.activityBar.location": "hidden",
+    "workbench.layoutControl.enabled": false,
+    "workbench.statusBar.visible": false,
+    "workbench.colorTheme": "Min Dark",
+    "workbench.iconTheme": "symbols",
+    "workbench.editor.showTabs": "none",
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.browser.showInTitleBar": false,
+    "workbench.editor.empty.hint": "hidden",
+
+    // Workbench Appearance Settings (Colors)
+    "workbench.colorCustomizations": {
+        "[Min Dark]": {
+            "editor.lineHighlightBackground": "#303030",
+            "scrollbarSlider.activeBackground": "#bfbfbf00",
+            "scrollbarSlider.hoverBackground": "#64646400",
+            "scrollbarSlider.background": "#79797900",
+            "tab.lastPinnedBorder": "#1f1f1f",
+            "tab.activeBorderTop": "#1f1f1f"
+        }
+    },
+
+    // Workbench Appearance Settings (Tree)
+    "workbench.tree.renderIndentGuides": "none",
+    "workbench.tree.enableStickyScroll": false,
+    "workbench.tree.indent": 12,
+
+    // Workbench Behavior Settings
+    "workbench.editor.enablePreview": false,
+    "workbench.startupEditor": "none",
+
+    // Workbench Security Settings
+    "security.workspace.trust.untrustedFiles": "newWindow",
+    "security.workspace.trust.startupPrompt": "never",
+    "security.workspace.trust.banner": "never",
+
+    // Zen Mode Settings
+    "zenMode.hideLineNumbers": false,
+    "zenMode.showTabs": "multiple"
+    
+}
